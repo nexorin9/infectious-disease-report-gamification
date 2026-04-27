@@ -1,0 +1,140 @@
+{
+  "dept_name": "内科",
+  "reports": [
+    {
+      "report_date": "2026-01-02",
+      "report_type": "细菌性痢疾",
+      "diagnosis_date": "2026-01-01",
+      "submit_date": "2026-01-02",
+      "icd_code": "U04.101",
+      "corrected": 0,
+      "correction_count": 0
+    },
+    {
+      "report_date": "2026-01-04",
+      "report_type": "霍乱",
+      "diagnosis_date": "2026-01-03",
+      "submit_date": "2026-01-04",
+      "icd_code": "A00.001",
+      "corrected": 0,
+      "correction_count": 0
+    },
+    {
+      "report_date": "2026-01-08",
+      "report_type": "病毒性肝炎",
+      "diagnosis_date": "2026-01-06",
+      "submit_date": "2026-01-08",
+      "icd_code": "B15.901",
+      "corrected": 0,
+      "correction_count": 0
+    },
+    {
+      "report_date": "2026-01-15",
+      "report_type": "肺结核",
+      "diagnosis_date": "2026-01-14",
+      "submit_date": "2026-01-15",
+      "icd_code": "A15.001",
+      "corrected": 0,
+      "correction_count": 0
+    },
+    {
+      "report_date": "2026-01-20",
+      "report_type": "麻疹",
+      "diagnosis_date": "2026-01-19",
+      "submit_date": "2026-01-20",
+      "icd_code": "B05.901",
+      "corrected": 0,
+      "correction_count": 0
+    },
+    {
+      "report_date": "2026-01-25",
+      "report_type": "新冠病毒感染",
+      "diagnosis_date": "2026-01-24",
+      "submit_date": "2026-01-25",
+      "icd_code": "U07.101",
+      "corrected": 0,
+      "correction_count": 0
+    },
+    {
+      "report_date": "2026-02-01",
+      "report_type": "流行性感冒",
+      "diagnosis_date": "2026-01-30",
+      "submit_date": "2026-02-01",
+      "icd_code": "J10.101",
+      "corrected": 0,
+      "correction_count": 0
+    },
+    {
+      "report_date": "2026-02-05",
+      "report_type": "细菌性痢疾",
+      "diagnosis_date": "2026-02-04",
+      "submit_date": "2026-02-05",
+      "icd_code": "A03.901",
+      "corrected": 1,
+      "correction_count": 1
+    },
+    {
+      "report_date": "2026-02-10",
+      "report_type": "肺结核",
+      "diagnosis_date": "2026-02-08",
+      "submit_date": "2026-02-10",
+      "icd_code": "A15.201",
+      "corrected": 0,
+      "correction_count": 0
+    },
+    {
+      "report_date": "2026-02-15",
+      "report_type": "病毒性肝炎",
+      "diagnosis_date": "2026-01-14",
+      "submit_date": "2026-02-15",
+      "icd_code": "B16.901",
+      "corrected": 1,
+      "correction_count": 2
+    },
+    {
+      "report_date": "2026-02-20",
+      "report_type": "霍乱",
+      "diagnosis_date": "2026-02-19",
+      "submit_date": "2026-02-20",
+      "icd_code": "A00.901",
+      "corrected": 0,
+      "correction_count": 0
+    },
+    {
+      "report_date": "2026-02-25",
+      "report_type": "麻疹",
+      "diagnosis_date": "2026-02-24",
+      "submit_date": "2026-02-25",
+      "icd_code": "B05.001",
+      "corrected": 0,
+      "correction_count": 0
+    },
+    {
+      "report_date": "2026-03-01",
+      "report_type": "新冠病毒感染",
+      "diagnosis_date": "2026-02-28",
+      "submit_date": "2026-03-01",
+      "icd_code": "U07.107",
+      "corrected": 0,
+      "correction_count": 0
+    },
+    {
+      "report_date": "2026-03-05",
+      "report_type": "细菌性痢疾",
+      "diagnosis_date": "2026-03-04",
+      "submit_date": "2026-03-05",
+      "icd_code": "A09.001",
+      "corrected": 0,
+      "correction_count": 0
+    },
+    {
+      "report_date": "2026-03-10",
+      "report_type": "病毒性肝炎",
+      "diagnosis_date": "2026-03-08",
+      "submit_date": "2026-03-10",
+      "icd_code": "B18.101",
+      "corrected": 0,
+      "correction_count": 0
+    }
+  ]
+}

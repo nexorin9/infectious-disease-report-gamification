@@ -1,0 +1,37 @@
+# Environment
+.env
+
+# Dependencies
+node_modules/
+
+# Data
+data/*.db
+data/*.sqlite
+
+# Logs
+logs/
+*.log
+
+# Build
+dist/
+build/
+
+# Temporary
+*.tmp
+*.temp
+__pycache__/
+*.pyc
+*.pyo
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Score (round metadata, not project)
+score.json
+
+# OS
+.DS_Store
+Thumbs.db
